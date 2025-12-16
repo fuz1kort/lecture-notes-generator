@@ -1,0 +1,48 @@
+﻿@model List<LectureNotesGenerator.Data.Entities.Lecture>
+
+@{
+    ViewData["Title"] = "Список лекций";
+}
+
+<h1>Список лекций</h1>
+
+<a href="@Url.Action("CreateLecture")">Добавить новую лекцию</a>
+
+<table>
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Название</th>
+        <th>Видео</th>
+        <th>Статус</th>
+        <th>PDF</th>
+        <th>Сообщение об ошибке</th>
+        <th>Дата создания</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var lecture in Model)
+    {
+        <tr>
+            <td>@lecture.Id</td>
+            <td>@lecture.Title</td>
+            <td>
+                <a href="@lecture.VideoUrl" target="_blank">Смотреть</a>
+            </td>
+            <td>@lecture.Status</td>
+            <td>
+                @if (!string.IsNullOrEmpty(lecture.PdfUrl))
+                {
+                    <a href="@lecture.PdfUrl" target="_blank">Скачать PDF</a>
+                }
+                else
+                {
+                    <span>-</span>
+                }
+            </td>
+            <td>@lecture.ErrorMessage ?? "-"</td>
+            <td>@lecture.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss")</td>
+        </tr>
+    }
+    </tbody>
+</table>

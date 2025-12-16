@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LectureNotesGenerator.WebApi", "LectureNotesGenerator.WebApi\LectureNotesGenerator.WebApi.csproj", "{26BE051A-8341-448A-95C2-65F382A4521F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LectureNotesGenerator.Shared", "LectureNotesGenerator.Shared\LectureNotesGenerator.Shared.csproj", "{05DBE83E-C51F-400F-9485-1D0DC6C1E231}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LectureNotesGenerator.Data", "LectureNotesGenerator.Data\LectureNotesGenerator.Data.csproj", "{17B80EA9-4062-4EB1-990F-0895A8DDB5F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LectureNotesGenerator.Worker", "LectureNotesGenerator.Worker\LectureNotesGenerator.Worker.csproj", "{CF9F97FA-57FB-46B2-88CA-0BB9B29FD775}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LectureNotesGenerator.Core", "LectureNotesGenerator.Core\LectureNotesGenerator.Core.csproj", "{4E72532A-994B-4FC5-ACDD-3CB7F19CAEA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LectureNotesGenerator.Infrastructure", "LectureNotesGenerator.Infrastructure\LectureNotesGenerator.Infrastructure.csproj", "{C4A90786-9C59-4398-A274-F024B86B62C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{26BE051A-8341-448A-95C2-65F382A4521F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26BE051A-8341-448A-95C2-65F382A4521F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26BE051A-8341-448A-95C2-65F382A4521F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26BE051A-8341-448A-95C2-65F382A4521F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05DBE83E-C51F-400F-9485-1D0DC6C1E231}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05DBE83E-C51F-400F-9485-1D0DC6C1E231}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05DBE83E-C51F-400F-9485-1D0DC6C1E231}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05DBE83E-C51F-400F-9485-1D0DC6C1E231}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17B80EA9-4062-4EB1-990F-0895A8DDB5F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17B80EA9-4062-4EB1-990F-0895A8DDB5F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17B80EA9-4062-4EB1-990F-0895A8DDB5F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17B80EA9-4062-4EB1-990F-0895A8DDB5F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF9F97FA-57FB-46B2-88CA-0BB9B29FD775}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF9F97FA-57FB-46B2-88CA-0BB9B29FD775}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF9F97FA-57FB-46B2-88CA-0BB9B29FD775}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF9F97FA-57FB-46B2-88CA-0BB9B29FD775}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E72532A-994B-4FC5-ACDD-3CB7F19CAEA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E72532A-994B-4FC5-ACDD-3CB7F19CAEA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E72532A-994B-4FC5-ACDD-3CB7F19CAEA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E72532A-994B-4FC5-ACDD-3CB7F19CAEA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4A90786-9C59-4398-A274-F024B86B62C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4A90786-9C59-4398-A274-F024B86B62C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4A90786-9C59-4398-A274-F024B86B62C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4A90786-9C59-4398-A274-F024B86B62C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

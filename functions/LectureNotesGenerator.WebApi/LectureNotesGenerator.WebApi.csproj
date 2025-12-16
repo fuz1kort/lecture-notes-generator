@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.22"/>
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2"/>
+        <PackageReference Include="Yandex.Cloud.SDK" Version="1.4.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\LectureNotesGenerator.Core\LectureNotesGenerator.Core.csproj" />
+      <ProjectReference Include="..\LectureNotesGenerator.Data\LectureNotesGenerator.Data.csproj" />
+      <ProjectReference Include="..\LectureNotesGenerator.Infrastructure\LectureNotesGenerator.Infrastructure.csproj" />
+      <ProjectReference Include="..\LectureNotesGenerator.Shared\LectureNotesGenerator.Shared.csproj" />
+    </ItemGroup>
+
+</Project>

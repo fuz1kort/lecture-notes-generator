@@ -1,0 +1,17 @@
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\bin\Debug\net8.0\LectureNotesGenerator.Core.deps.json
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\bin\Debug\net8.0\LectureNotesGenerator.Core.dll
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\bin\Debug\net8.0\LectureNotesGenerator.Core.pdb
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\bin\Debug\net8.0\LectureNotesGenerator.Data.dll
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\bin\Debug\net8.0\LectureNotesGenerator.Shared.dll
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\bin\Debug\net8.0\LectureNotesGenerator.Data.pdb
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\bin\Debug\net8.0\LectureNotesGenerator.Shared.pdb
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\LectureNotesGenerator.Core.csproj.AssemblyReference.cache
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\LectureNotesGenerator.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\LectureNotesGenerator.Core.AssemblyInfoInputs.cache
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\LectureNotesGenerator.Core.AssemblyInfo.cs
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\LectureNotesGenerator.Core.csproj.CoreCompileInputs.cache
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\LectureN.E466DA44.Up2Date
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\LectureNotesGenerator.Core.dll
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\refint\LectureNotesGenerator.Core.dll
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\LectureNotesGenerator.Core.pdb
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Core\obj\Debug\net8.0\ref\LectureNotesGenerator.Core.dll

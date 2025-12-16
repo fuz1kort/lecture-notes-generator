@@ -1,0 +1,12 @@
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\bin\Debug\net8.0\LectureNotesGenerator.Shared.deps.json
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\bin\Debug\net8.0\LectureNotesGenerator.Shared.dll
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\bin\Debug\net8.0\LectureNotesGenerator.Shared.pdb
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\LectureNotesGenerator.Shared.csproj.AssemblyReference.cache
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\LectureNotesGenerator.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\LectureNotesGenerator.Shared.AssemblyInfoInputs.cache
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\LectureNotesGenerator.Shared.AssemblyInfo.cs
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\LectureNotesGenerator.Shared.csproj.CoreCompileInputs.cache
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\LectureNotesGenerator.Shared.dll
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\refint\LectureNotesGenerator.Shared.dll
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\LectureNotesGenerator.Shared.pdb
+C:\Users\gafar\Документы\ВвОТ\HW2\functions\LectureNotesGenerator.Shared\obj\Debug\net8.0\ref\LectureNotesGenerator.Shared.dll
