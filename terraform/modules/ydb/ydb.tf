@@ -10,7 +10,7 @@ terraform {
 }
 
 resource "yandex_ydb_database_serverless" "lecture_metadata_db" {
-  name      = var.db_name
+  name = var.db_name
   serverless_database {
     storage_size_limit = 1
   }
@@ -26,31 +26,31 @@ resource "yandex_ydb_table" "lecture_table" {
   }
 
   column {
-    name = "title"
-    type = "Utf8"
+    name     = "title"
+    type     = "Utf8"
     not_null = true
   }
 
   column {
-    name = "video_url"
-    type = "Utf8"
+    name     = "video_url"
+    type     = "Utf8"
     not_null = true
   }
 
   column {
-    name = "status"
-    type = "Utf8"
+    name     = "status"
+    type     = "Utf8"
     not_null = true
   }
 
   column {
-    name = "created_at"
-    type = "Timestamp"
+    name     = "created_at"
+    type     = "Timestamp"
     not_null = true
   }
 
   column {
-    name = "pdf_url"
+    name = "pdf_object_key"
     type = "Utf8"
   }
 

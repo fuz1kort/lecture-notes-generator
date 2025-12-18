@@ -1,48 +1,76 @@
 openapi: "3.0.0"
 info:
   version: 1.0.0
-  title: Document API Gateway
+  title: Lecture Notes Generator API Gateway
 paths:
-  /documents:
+  /:
+    get:
+      summary: Show form to create new lecture note (HTML)
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: ${webapi_func_id}
+        service_account_id: ${api_gw_sa}
+        tag: "latest"
+        payload_format_version: "1.0"
+      responses:
+        '200':
+          description: Ok
+
+  /lectures:
     post:
-      summary: Upload document async
+      summary: Create new lecture note via form submission
       requestBody:
         required: true
         content:
-          application/json:
+          application/x-www-form-urlencoded:
             schema:
               type: object
-              required: [name, url]
+              required: [title, video_url]
               properties:
-                name:
+                title:
                   type: string
-                url:
+                  description: Title of the lecture
+                video_url:
                   type: string
-      x-yc-apigateway-integration:
-        type: cloud_ymq
-        action: SendMessage
-        folder_id: ${folder_id}
-        queue_url: ${mq_url}
-        service_account_id: ${api_gw_sa_id}
-        
-    get:
-      summary: Get documents list
+                  description: Public Yandex Disk link to the video
+      responses:
+        '303':
+          description: Redirect to lectures list after successful creation
       x-yc-apigateway-integration:
         type: cloud_functions
-        function_id: ${func_id}
-        service_account_id: ${api_gw_sa_id}
+        function_id: ${webapi_func_id}
+        service_account_id: ${api_gw_sa}
+        tag: "latest"
+        payload_format_version: "1.0"
 
-  /documents/{id}:
     get:
-      summary: Download document
+      summary: List all lecture note lectures
+      responses:
+        '200':
+          description: List of lectures
+          content:
+            text/html: # Так как возвращаете HTML
+              schema:
+                type: string
+      x-yc-apigateway-integration:
+        type: cloud_functions
+        function_id: ${webapi_func_id}
+        service_account_id: ${api_gw_sa}
+        tag: "latest"
+        payload_format_version: "1.0"
+
+  /pdf/{object_key}:
+    get:
+      summary: Download generated PDF by object key
       parameters:
-        - name: id
+        - name: object_key
           in: path
           required: true
           schema:
             type: string
+            description: The object key of the PDF in storage
       x-yc-apigateway-integration:
         type: object_storage
         bucket: ${bucket_name}
-        object: '{id}'
-        service_account_id: ${api_gw_sa_id}
+        object: 'pdf/{object_key}'
+        service_account_id: ${api_gw_sa}

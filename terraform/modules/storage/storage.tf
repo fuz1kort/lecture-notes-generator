@@ -10,5 +10,16 @@ terraform {
 }
 
 resource "yandex_storage_bucket" "lecture_bucket" {
-  bucket = var.bucket_name
+  bucket    = var.bucket_name
+  folder_id = var.folder_id
+  force_destroy = true
+
+  lifecycle_rule {
+    id      = "delete_after_24h"
+    enabled = true
+
+    expiration {
+      days = 1
+    }
+  }
 }

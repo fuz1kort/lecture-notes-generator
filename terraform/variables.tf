@@ -1,7 +1,3 @@
-variable "yc_token" {
-  type = string
-}
-
 variable "cloud_id" {
   type = string
 }

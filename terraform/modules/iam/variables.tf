@@ -10,6 +10,10 @@ variable "trigger_sa_name" {
   type = string
 }
 
-variable "func_sa_name" {
+variable "webapi_func_sa_name" {
+  type = string
+}
+
+variable "worker_func_sa_name" {
   type = string
 }
