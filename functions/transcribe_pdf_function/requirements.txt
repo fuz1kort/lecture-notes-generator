@@ -1,0 +1,6 @@
+boto3
+ydb
+python-json-logger
+fpdf2
+yandex-speechkit
+openai

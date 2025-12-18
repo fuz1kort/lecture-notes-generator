@@ -1,0 +1,4 @@
+boto3
+ydb
+python-json-logger
+requests

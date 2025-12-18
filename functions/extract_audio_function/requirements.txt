@@ -1,0 +1,5 @@
+boto3
+ydb
+python-json-logger
+audio_extract
+setuptools
